@@ -1,0 +1,19 @@
+# Compile of and_gate.v was successful.
+# Compile of and_gate_tb.v was successful.
+# 2 compiles, 0 failed with no errors.
+# Load canceled
+vsim -gui work.and_gate_tb
+# vsim -gui work.and_gate_tb 
+# Start time: 16:00:59 on Feb 08,2026
+# Loading work.and_gate_tb
+# Loading work.and_gate
+add wave  \
+sim:/and_gate_tb/a \
+sim:/and_gate_tb/b \
+sim:/and_gate_tb/y
+run -all
+# ** Note: $stop    : C:/Users/Lenovo/Desktop/New folder/and_gate_tb.v(21)
+#    Time: 50 ns  Iteration: 0  Instance: /and_gate_tb
+# Break in Module and_gate_tb at C:/Users/Lenovo/Desktop/New folder/and_gate_tb.v line 21
+# End time: 16:26:23 on Feb 08,2026, Elapsed time: 0:25:24
+# Errors: 0, Warnings: 6

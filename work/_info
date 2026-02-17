@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vand_gate
+Z0 !s110 1770546566
+!i10b 1
+!s100 GkW>[2B0?5OX0deXgb`C?3
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IQJYYzLGP5QQ?JNUK9?`D;1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/Lenovo/Desktop/New folder
+w1770546527
+8C:/Users/Lenovo/Desktop/New folder/and_gate.v
+FC:/Users/Lenovo/Desktop/New folder/and_gate.v
+!i122 0
+L0 2 7
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1770546566.000000
+!s107 C:/Users/Lenovo/Desktop/New folder/and_gate.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Lenovo/Desktop/New folder/and_gate.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vand_gate_tb
+R0
+!i10b 1
+!s100 U?[A43a71[BZiXC[O6Hh50
+R1
+IPUKkGOnN36`7WamgJ5mHo3
+R2
+R3
+w1770546540
+8C:/Users/Lenovo/Desktop/New folder/and_gate_tb.v
+FC:/Users/Lenovo/Desktop/New folder/and_gate_tb.v
+!i122 1
+L0 4 21
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Lenovo/Desktop/New folder/and_gate_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Lenovo/Desktop/New folder/and_gate_tb.v|
+!i113 1
+R6
+R7
